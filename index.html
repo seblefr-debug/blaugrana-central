@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blaugrana Central</title>
+<style>
+:root { --bg: #f4f6fb; --panel: #fff; --ink: #12193a; --soft: #4b5378; --blau: #004d98; --grana: #a50044; --line: #dfe3f0; }
+@media (prefers-color-scheme: dark) { :root { --bg: #070b1f; --panel: #111833; --ink: #eef1ff; --soft: #aab3d6; --blau: #6ea8ff; --grana: #ff6f9f; --line: #232c52; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+.hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; border-bottom: 6px solid; border-image: linear-gradient(90deg, var(--blau) 50%, var(--grana) 50%) 1; padding-bottom: 20px; }
+.hero img { width: 112px; height: 112px; border-radius: 50%; }
+h1 { font-size: 34px; line-height: 1.1; margin: 0; }
+.soft { color: var(--soft); }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 4px 20px 12px; margin-top: 22px; }
+a { color: var(--blau); }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <img src="logo.png" alt="Logo Blaugrana Central">
+    <div><h1>Blaugrana Central</h1><div class="soft">L'espace des culés, The culés' corner</div></div>
+  </div>
+  <div class="card" lang="fr">
+    <p>L'application des supporters blaugrana : derniers résultats et prochains matchs, pronos, ton onze, notes des joueurs, homme du match, question du jour, débat du jour et classement entre supporters.</p>
+    <p>Application gratuite et non officielle, sans lien avec un club ni avec ses partenaires. Disponible en français, anglais, espagnol, catalan et arabe.</p>
+  </div>
+  <div class="card" lang="en">
+    <p>The app for blaugrana fans: latest results and upcoming matches, predictions, your XI, player ratings, man of the match, question of the day, debate of the day and fan rankings.</p>
+    <p>Free, unofficial app with no link to any club or its partners.</p>
+  </div>
+  <p><a href="confidentialite.html">Politique de confidentialité, Privacy policy</a><br>
+     <a href="confidentialite.html#suppression">Supprimer son compte, Delete your account</a><br>
+     Contact : <a href="mailto:seblefr@gmail.com">seblefr@gmail.com</a></p>
+</main>
+</body>
+</html>
